@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .input {
+    @apply bg-black bg-opacity-30 text-white p-3 rounded-md placeholder-gray-300 
+           text-sm focus:outline-none focus:border-white/60 border border-white/20;
+  }
+}
+
+.gradient-text {
+  background: linear-gradient(90deg,#FFFFFF,#A4A4A4,#BC947A,#797979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
